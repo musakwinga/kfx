@@ -1,0 +1,15 @@
+{
+  "name": "kichele-fx",
+  "version": "1.0.0",
+  "description": "Kichele FX - Forex Trading Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p $PORT"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
